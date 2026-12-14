@@ -1,4 +1,4 @@
-# Disassembled BIOS from 8088 machines
+Szabadságosan fut
 
 *   Tandy 1000
 *   Tandy 1000a
